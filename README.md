@@ -114,7 +114,7 @@ It uses a *Standard* function that keeps the fan from hunting up and down:
 - **Slowing down is delayed.** The temperature must drop by 6 °C (*deviance*) and stay there for 30 s (*response delay*). Speeding up isn't delayed (*only downward*).
 - **Extremes are exempt.** The 15 % rule is skipped at 0 % and 100 % (*bypass minimum at extremes*), so the fan can still turn fully off or go to full speed.
 
-## Alternative without CoolerControl
+## Alternative without CoolerControl (Claude suggestion)
 
 asus-fan-control-ec has its own curve daemon. It's simpler, but you can't see or change the curve in a UI.
 

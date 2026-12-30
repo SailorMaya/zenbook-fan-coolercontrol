@@ -2,6 +2,9 @@
 
 <img src="assets/banner.png" alt="zenbook-fan-coolercontrol">
 
+> [!TIP]
+> **There's a newer, simpler solution: [zenbook-fan](https://github.com/SailorMaya/zenbook-fan).** It installs with one command and needs no CoolerControl, plugin or asus-fan-control-ec. It drives the fan itself, with the same curve. This repo stays up for anyone who prefers the CoolerControl setup.
+
 A working fan curve for the **ASUS ZenBook UX533FN** (i5-8265U, MX150) on Linux, using [CoolerControl](https://gitlab.com/coolercontrol/coolercontrol) and [asus-fan-control-ec](https://github.com/Keyitdev/asus-fan-control-ec).
 
 ## Backstory

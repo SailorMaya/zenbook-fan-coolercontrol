@@ -1,0 +1,22 @@
+{
+  "devices": [
+    {
+      "id": "asus-ec-fan",
+      "label": "ASUS EC fan",
+      "channels": [
+        {
+          "id": "fan1",
+          "label": "Fan",
+          "commands": {
+            "get_rpm": "asus-fan-control-ec fan-info | awk '/^fan1:/{f=1;next} /^fan[0-9]+:/{f=0} f && /Fan speed reg:/{print $4;exit}'",
+            "get_duty": "asus-fan-control-ec fan-info | awk '/^fan1:/{f=1;next} /^fan[0-9]+:/{f=0} f && /PWM duty:/{gsub(/[()%]/,\"\",$4);print $4;exit}'",
+            "set_duty": "asus-fan-control-ec setp {duty}",
+            "enable_manual": "",
+            "reset": "asus-fan-control-ec set -1"
+          }
+        }
+      ],
+      "temps": []
+    }
+  ]
+}

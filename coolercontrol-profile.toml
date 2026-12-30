@@ -1,0 +1,27 @@
+# Reference only: the function and profile in CoolerControl's config format
+# (/etc/coolercontrol/config.toml). Device UIDs differ per machine, so set these up in the UI
+# and pick your own CPU temperature (Intel Core ... -> temp1) as the profile's source.
+
+[[functions]]
+name = "Hysteresis"
+f_type = "Standard"
+duty_minimum = 15             # minimum duty change before a new duty is applied
+duty_maximum = 0
+step_size_min_decreasing = 0
+step_size_max_decreasing = 0
+response_delay = 30           # seconds
+deviance = 6.0                # °C
+only_downward = true          # delay/deviance only when slowing down
+threshold_hopping = false
+bypass_min_at_extremes = true # 0 % and 100 % ignore the minimum change
+
+[[profiles]]
+name = "ZenBook fan"
+p_type = "Graph"
+# [CPU °C, fan %]
+speed_profile = [[40.0, 0], [50.0, 0], [55.7, 10], [64.3, 30], [69.9, 52], [80.0, 80], [90.0, 92], [95.0, 96], [100.0, 100]]
+temp_min = 40.0
+temp_max = 125.0
+
+[settings]
+apply_on_boot = true

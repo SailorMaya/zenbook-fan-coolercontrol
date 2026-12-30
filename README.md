@@ -4,10 +4,10 @@
 
 A working fan curve for the **ASUS ZenBook UX533FN** (i5-8265U, MX150) on Linux, using [CoolerControl](https://gitlab.com/coolercontrol/coolercontrol) and [asus-fan-control-ec](https://github.com/Keyitdev/asus-fan-control-ec).
 
-On this laptop the fan can stay off even when the CPU gets hot, and normal fan tools can't control it. This setup lets CoolerControl drive the fan with your own curve.
+## Backstory
+My Asus laptop just fries itself to death if I have the nvidia card enabled. I used to work around this by disabling the nvidia card in the kernel but it comes with its own problems. I ended up finding some projects that could interface with the fans and made a custom plugin for cooler control along with a fan curve. I did all of this myself I just had Claude make the repo to explain it. I might update this repo or make a new one if I can find a better solution with Claude, but for now this works fine.
 
 ## The problem
-
 Linux's `asus` hwmon driver (from `asus_wmi` / `asus_nb_wmi`) only gives this laptop's fan:
 
 - `fan1_input`: the fan speed, read-only
